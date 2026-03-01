@@ -11,7 +11,6 @@
 body {
   display: flex;
   flex-direction: column;
-  align-items: center;
   gap: 2rem;
   min-height: 100vh;
   background-color: $grey-100;
@@ -47,6 +46,9 @@ p {
 @import url("https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
 
 @media (min-width: $tablet) {
+  body {
+    padding-inline: 4rem;
+  }
   main {
     grid-template-rows: repeat(4, 1fr);
     grid-template-columns: repeat(8, 1fr);
@@ -67,10 +69,6 @@ p {
 @media (min-width: $desktop) {
   body {
     padding-inline: 6rem;
-  }
-
-  .card {
-    flex: 1;
   }
   .card-dan {
     grid-area: dan;
@@ -93,7 +91,6 @@ p {
   }
 
   main {
-    padding-block: 16vh;
     padding-inline: 12vw;
     grid-template-columns: repeat(4, 1fr);
     grid-template-rows: auto;

@@ -87,6 +87,7 @@
   line-height: 110%;
   color: hsl(0, 0%, 100%);
   text-align: center;
+  align-self: center;
   margin-top: auto;
   color: hsl(0, 0%, 100%);
   background-color: hsl(264, 82%, 70%);
@@ -115,7 +116,6 @@
 body {
   display: flex;
   flex-direction: column;
-  align-items: center;
   gap: 2rem;
   min-height: 100vh;
   background-color: hsl(214, 17%, 92%);
@@ -166,6 +166,9 @@ p {
 }
 
 @media (min-width: 768px) {
+  body {
+    padding-inline: 4rem;
+  }
   main {
     grid-template-rows: repeat(4, 1fr);
     grid-template-columns: repeat(8, 1fr);
@@ -184,9 +187,6 @@ p {
   body {
     padding-inline: 6rem;
   }
-  .card {
-    flex: 1;
-  }
   .card-dan {
     grid-area: dan;
   }
@@ -203,7 +203,6 @@ p {
     grid-area: kira;
   }
   main {
-    padding-block: 16vh;
     padding-inline: 12vw;
     grid-template-columns: repeat(4, 1fr);
     grid-template-rows: auto;

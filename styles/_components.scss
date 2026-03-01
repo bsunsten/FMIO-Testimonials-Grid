@@ -59,6 +59,7 @@
 .attribution {
   @include text-preset-4;
   text-align: center;
+  align-self: center;
   margin-top: auto;
   color: $white;
   background-color: $purple-300;
