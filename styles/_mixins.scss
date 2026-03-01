@@ -1,0 +1,34 @@
+@use "./variables" as *;
+
+@mixin text-preset-1($color: $white) {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-size: 1.25rem;
+  line-height: 120%;
+  font-weight: 600;
+  color: $color;
+}
+
+@mixin text-preset-2($color: $white) {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-width: 500%;
+  font-size: 0.813rem;
+  font-weight: 600;
+  line-height: 110%;
+  color: $color;
+}
+
+@mixin text-preset-3($color: $white) {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-size: 0.813rem;
+  font-weight: 400;
+  line-height: 140%;
+  color: $color;
+}
+
+@mixin text-preset-4($color: $white) {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-size: 0.688rem;
+  font-weight: 00;
+  line-height: 110%;
+  color: $color;
+}

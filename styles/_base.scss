@@ -1,0 +1,104 @@
+@use "./mixins" as *;
+@use "./variables" as *;
+@use "./components" as *;
+
+*,
+*::before {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  min-height: 100vh;
+  background-color: $grey-100;
+  padding-block: 4rem;
+  padding-inline: 2rem;
+}
+
+main {
+  display: grid;
+  flex-grow: 1;
+  grid-template-columns: repeat(4, 1fr);
+  place-content: center;
+  gap: 2rem;
+  max-width: 112.5rem;
+}
+
+h2 {
+  @include text-preset-2;
+}
+
+h3 {
+  @include text-preset-4;
+}
+
+h4 {
+  @include text-preset-1;
+}
+
+p {
+  @include text-preset-3;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+@media (min-width: $tablet) {
+  main {
+    grid-template-rows: repeat(4, 1fr);
+    grid-template-columns: repeat(8, 1fr);
+  }
+
+  .card {
+    grid-column: 1/9;
+  }
+
+  .tab-card-short-left {
+    grid-column: 1/5;
+  }
+  .tab-card-short-right {
+    grid-column: 5/9;
+  }
+}
+
+@media (min-width: $desktop) {
+  body {
+    padding-inline: 6rem;
+  }
+
+  .card {
+    flex: 1;
+  }
+  .card-dan {
+    grid-area: dan;
+  }
+
+  .card-jon {
+    grid-area: jon;
+  }
+
+  .card-jean {
+    grid-area: jean;
+  }
+
+  .card-pat {
+    grid-area: pat;
+  }
+
+  .card-kira {
+    grid-area: kira;
+  }
+
+  main {
+    padding-block: 16vh;
+    padding-inline: 12vw;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: auto;
+    grid-template-areas:
+      "dan dan jon kira"
+      "jean pat pat kira";
+  }
+}
