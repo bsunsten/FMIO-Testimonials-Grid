@@ -116,6 +116,7 @@
 body {
   display: flex;
   flex-direction: column;
+  align-items: center;
   gap: 2rem;
   min-height: 100vh;
   background-color: hsl(214, 17%, 92%);
@@ -128,8 +129,8 @@ main {
   flex-grow: 1;
   grid-template-columns: repeat(4, 1fr);
   place-content: center;
-  gap: 2rem;
-  max-width: 112.5rem;
+  gap: 1.5rem;
+  max-width: 75rem;
 }
 
 h2 {
@@ -203,7 +204,6 @@ p {
     grid-area: kira;
   }
   main {
-    padding-inline: 12vw;
     grid-template-columns: repeat(4, 1fr);
     grid-template-rows: auto;
     grid-template-areas: "dan dan jon kira" "jean pat pat kira";
